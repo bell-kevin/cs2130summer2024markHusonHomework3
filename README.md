@@ -222,6 +222,28 @@ No Marks
 / 0 pts
 Total Points: 0
 
+
+
+
+Program output:
+
+?- route(dgz,ppg,Stops).
+Cities: [csi,ppg]
+Cities: [qyy,csi,ppg]
+Cities: [dgz,qyy,csi,ppg]
+
+Stops = 2 ;
+Cities: [csi,ppg]
+Cities: [brw,csi,ppg]
+Cities: [tva,brw,csi,ppg]
+Cities: [azi,tva,brw,csi,ppg]
+Cities: [dgz,azi,tva,brw,csi,ppg]
+
+Stops = 4 ;
+false.
+
+?-
+
 == We're Using GitHub Under Protest ==
 
 This project is currently hosted on GitHub.  This is not ideal; GitHub is a
